@@ -9,11 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-09
+
 ### Security
 
 - `serde_json` updated to 1.0.157 for RUSTSEC-2026-0649, RUSTSEC-2026-0650 and
   RUSTSEC-2026-0659. `serde` 1.0.229 and `pin-project-lite` 0.2.17 were yanked and are updated
   too.
+- `rustix` updated to 1.1.6 for RUSTSEC-2026-0486.
 
 ## [0.3.0] - 2026-11-09
 
@@ -243,6 +246,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The static HTML gallery generator. `pixrs serve` replaces it.
 - Unused `polars` dependency.
 
-[Unreleased]: https://github.com/kthy/pixrs/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/kthy/pixrs/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/kthy/pixrs/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/kthy/pixrs/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/kthy/pixrs/releases/tag/v0.2.0
