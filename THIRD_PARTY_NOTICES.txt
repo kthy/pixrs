@@ -14,7 +14,7 @@ ffmpeg and ffprobe (https://ffmpeg.org/), and Chromaprint's fpcalc
 (https://acoustid.org/chromaprint).
 
 Licenses:
-- MIT License: 206
+- MIT License: 205
 - BSD 3-Clause "New" or "Revised" License: 30
 - ISC License: 17
 - Apache License 2.0: 5
@@ -5552,7 +5552,7 @@ THE SOFTWARE.
 ================================================================================
 MIT License
 
-Used by: aho-corasick, byteorder-lite, jiff-core, jiff, memchr, walkdir
+Used by: aho-corasick, byteorder-lite, jiff-core, jiff, memchr
 
 The MIT License (MIT)
 
