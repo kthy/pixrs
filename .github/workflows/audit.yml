@@ -40,7 +40,7 @@ jobs:
       # audit-check uses the cargo-audit on PATH and otherwise runs `cargo install cargo-audit`,
       # the latest release with freshly resolved dependencies, in a job that can write issues
       # and checks. This one is a pinned release, checked against install-action's SHA-256.
-      - uses: taiki-e/install-action@fe3acb53a98b62c772db35de75ce0e4595e7ca8c # v2.90.8
+      - uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
         with:
           tool: cargo-audit@0.22.2
       - uses: rustsec/audit-check@69366f33c96575abad1ee0dba8212993eecbe998 # v2.0.0
