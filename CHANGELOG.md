@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- `serde_json` updated to 1.0.157 for RUSTSEC-2026-0649, RUSTSEC-2026-0650 and
+  RUSTSEC-2026-0659. `serde` 1.0.229 and `pin-project-lite` 0.2.17 were yanked and are updated
+  too.
+
 ## [0.3.0] - 2026-11-09
 
 ### Added
