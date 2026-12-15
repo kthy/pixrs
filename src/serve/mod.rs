@@ -700,18 +700,18 @@ mod tests {
         let jpeg = image::load_from_memory(&body(res).await).unwrap();
         assert_eq!((jpeg.width(), jpeg.height()), (320, 240));
 
-        let cached: Vec<_> = walkdir::WalkDir::new(&f.cache)
+        let cached = walkdir::WalkDir::new(&f.cache)
             .into_iter()
             .filter_map(Result::ok)
             .filter(|e| e.file_type().is_file())
-            .collect();
-        assert_eq!(cached.len(), 1);
-        let library: Vec<_> = walkdir::WalkDir::new(&f.root)
+            .count();
+        assert_eq!(cached, 1);
+        let library = walkdir::WalkDir::new(&f.root)
             .into_iter()
             .filter_map(Result::ok)
             .filter(|e| e.file_type().is_file())
-            .collect();
-        assert_eq!(library.len(), 3);
+            .count();
+        assert_eq!(library, 3);
     }
 
     #[tokio::test]
