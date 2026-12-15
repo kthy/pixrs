@@ -56,7 +56,7 @@ features = ["bmp", "gif", "jpeg", "png", "tiff", "webp"]
 [dev-dependencies]
 pretty_assertions = "1.4"
 tempfile = "3.10"
-walkdir = "2"
+walkdir = "3"
 
 [lints.clippy]
 pedantic = { level = "warn", priority = -1 }
