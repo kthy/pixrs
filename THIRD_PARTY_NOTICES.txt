@@ -14,7 +14,7 @@ ffmpeg and ffprobe (https://ffmpeg.org/), and Chromaprint's fpcalc
 (https://acoustid.org/chromaprint).
 
 Licenses:
-- MIT License: 205
+- MIT License: 207
 - BSD 3-Clause "New" or "Revised" License: 30
 - ISC License: 17
 - Apache License 2.0: 5
@@ -5173,7 +5173,7 @@ SOFTWARE.
 ================================================================================
 MIT License
 
-Used by: block2, chrono, dispatch2, libm, maud, maud_macros, objc2-encode, objc2, rsqlite-vfs, windows-core, windows-implement, windows-interface, windows-link, windows-result, windows-strings, windows-sys, windows-sys, windows-targets, windows_aarch64_gnullvm, windows_aarch64_msvc, windows_i686_gnu, windows_i686_gnullvm, windows_i686_msvc, windows_x86_64_gnu, windows_x86_64_gnullvm, windows_x86_64_msvc
+Used by: block2, chrono, dispatch2, libm, maud, maud_macros, objc2-encode, objc2, rsqlite-vfs, windows-core, windows-implement, windows-interface, windows-link, windows-link, windows-result, windows-strings, windows-sys, windows-sys, windows-sys, windows-targets, windows_aarch64_gnullvm, windows_aarch64_msvc, windows_i686_gnu, windows_i686_gnullvm, windows_i686_msvc, windows_x86_64_gnu, windows_x86_64_gnullvm, windows_x86_64_msvc
 
 MIT License
 

@@ -5,7 +5,7 @@
  * This file is part of PixRS: <https://github.com/kthy/pixrs>                                   *
  *************************************************************************************************/
 
-use rusqlite::types::{FromSql, FromSqlResult, ToSql, ToSqlOutput, Value, ValueRef};
+use rusqlite::types::{Assign, FromSql, FromSqlResult, ToSql, Value, ValueRef};
 use serde::{Deserialize, Serialize};
 use std::fmt;
 use std::path::Path;
@@ -24,8 +24,8 @@ impl fmt::Display for LibraryId {
 }
 
 impl ToSql for LibraryId {
-    fn to_sql(&self) -> rusqlite::Result<ToSqlOutput<'_>> {
-        self.0.to_sql()
+    fn to_sql(&self, a: Assign<'_>) -> rusqlite::Result<()> {
+        self.0.to_sql(a)
     }
 }
 
@@ -118,8 +118,8 @@ impl fmt::Display for Root {
 }
 
 impl ToSql for Root {
-    fn to_sql(&self) -> rusqlite::Result<ToSqlOutput<'_>> {
-        self.0.to_sql()
+    fn to_sql(&self, a: Assign<'_>) -> rusqlite::Result<()> {
+        self.0.to_sql(a)
     }
 }
 

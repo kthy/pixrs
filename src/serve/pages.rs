@@ -14,7 +14,7 @@ use crate::media::MediaType;
 use axum::extract::{Path as UrlPath, Query, State};
 use axum::response::{Html, IntoResponse, Redirect, Response};
 use indicatif::HumanBytes;
-use maud::{html, Markup, DOCTYPE};
+use maud::{html, Html as Markup, DOCTYPE};
 use serde::{Deserialize, Deserializer};
 use std::sync::Arc;
 use time::{Month, OffsetDateTime};

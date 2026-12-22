@@ -6,7 +6,7 @@
  *************************************************************************************************/
 
 use crate::decode::Decoder;
-use rusqlite::types::{FromSql, FromSqlError, FromSqlResult, ToSql, ToSqlOutput, Value, ValueRef};
+use rusqlite::types::{Assign, FromSql, FromSqlError, FromSqlResult, ToSql, Value, ValueRef};
 use std::fmt;
 use std::path::Path;
 use std::str::FromStr;
@@ -124,8 +124,8 @@ impl fmt::Display for MediaType {
 }
 
 impl ToSql for MediaType {
-    fn to_sql(&self) -> rusqlite::Result<ToSqlOutput<'_>> {
-        Ok(ToSqlOutput::from(self.as_str()))
+    fn to_sql(&self, a: Assign<'_>) -> rusqlite::Result<()> {
+        self.as_str().to_sql(a)
     }
 }
 
