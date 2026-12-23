@@ -28,7 +28,7 @@ jobs:
           persist-credentials: false
       # A pinned release, checked against install-action's SHA-256: the auditor runs with this
       # job's token, so it must not be whatever PyPI serves today.
-      - uses: taiki-e/install-action@9f78f439ff4ba5688fff80825994fe9316579347 # v2.90.17
+      - uses: taiki-e/install-action@796b71f44efba433c90f3fb578eeb2fc2e0c364c # v2.91.2
         with:
           tool: zizmor@1.31.1
       - name: Run zizmor
