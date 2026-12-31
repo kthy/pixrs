@@ -1022,9 +1022,9 @@ dependencies = [
 
 [[package]]
 name = "nom-exif"
-version = "3.8.0"
+version = "3.8.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3217a90c724aa7c99f53b2fc7eec37b63e3e9aa1801ebe031dee75234d9c8339"
+checksum = "81ead3a9f2324532f225438f1f45575c389240e5eeacfb5e5dada0823c1a8a56"
 dependencies = [
  "bytes",
  "chrono",
